@@ -1,41 +1,41 @@
-# Unlimitade Storage: documentation index
+# Unlimitade Storage: documentation
 
-**Last updated:** 2026-12-05
+Unlimitade Storage is a web file manager. It keeps the file bytes as messages in a private Telegram channel and keeps names, folders and IDs in a local SQLite database. The app is a single Next.js (App Router, TypeScript) project in `unlimitade-storage/`.
 
-This folder holds the docs-as-code set for the repository. The app itself is the Next.js project in `unlimitade-storage/`.
+## The five pillars
 
-## What is in each folder
-
-| Folder or file | What it holds |
-|----------------|---------------|
-| [architecture/](architecture/README.md) | arc42 architecture documentation, one file per section (12 sections). |
-| [adr/](adr/README.md) | Architecture Decision Records (ADRs) in Nygard style, with an index and a blank template. |
-| [requirements/traceability-matrix.md](requirements/traceability-matrix.md) | Requirements traceability matrix (RTM): requirement, design, code, tests and status. |
-| [components/](components/) | Older component notes that were already in this folder. Left unchanged. |
-
-## Existing documents outside this folder
-
-These files were already in the repository. This docs set links to them and does not copy them.
-
-- [../README.md](../README.md): project overview, setup steps, user manual and roadmap.
-- [../ARCHITECTURE.md](../ARCHITECTURE.md): short architecture map with a directory table and entry points.
-- [../CLAUDE.md](../CLAUDE.md): command and convention notes for tools.
-- [../unlimitade-storage/PLAN.md](../unlimitade-storage/PLAN.md): the original build plan, with the options that were compared. The ADRs cite it.
-- [../unlimitade-storage/AGENTS.md](../unlimitade-storage/AGENTS.md): warning that this Next.js version has breaking changes compared with older releases.
-
-## Docs as code
-
-These rules apply to every change in this repository.
-
-1. **Docs live in the repo.** They sit next to the code they describe. Keep them in Markdown.
-2. **Diagrams use Mermaid.** Put diagrams in the Markdown file, not as image files.
-3. **Same pull request.** A change to behaviour, structure or configuration updates the matching docs in the same pull request as the code.
-4. **New decisions get a new ADR.** Do not rewrite an accepted ADR. If a decision changes, write a new ADR that supersedes the old one, and set the old status to `superseded by ADR-NNNN`.
-5. **Requirements are traced.** Every new requirement gets a row in the [traceability matrix](requirements/traceability-matrix.md), with its design, code and test links.
-6. **Links must work.** Repo paths in backticks must exist. Check links when you move a file.
+| # | Pillar | What it answers | Start here |
+|---|--------|-----------------|------------|
+| 1 | Docs as Code | How these docs are written, reviewed and kept current | [01-docs-as-code](01-docs-as-code/README.md) |
+| 2 | arc42 | The whole architecture, in 12 standard sections | [02-arc42](02-arc42/README.md) |
+| 3 | C4 model | Architecture diagrams: context → containers → components → code | [03-c4-model](03-c4-model/README.md) |
+| 4 | ADR (MADR) | Why each significant technical decision was made | [04-adr](04-adr/README.md) |
+| 5 | RTM | Requirement → design → code → test, and the gaps | [05-rtm](05-rtm/README.md) |
 
 ## Where to start
 
-- New to the project: read [architecture/01-introduction-and-goals.md](architecture/01-introduction-and-goals.md), then [architecture/05-building-block-view.md](architecture/05-building-block-view.md).
-- Making a design choice: check the [ADR index](adr/README.md) first.
-- Checking what is built: check the [traceability matrix](requirements/traceability-matrix.md).
+| You are… | Read |
+|----------|------|
+| New to the project | [arc42 §1 Introduction](02-arc42/01-introduction-and-goals.md), then [C4 Level 1](03-c4-model/01-system-context.md) and [Level 2](03-c4-model/02-container.md) |
+| About to change the code | [Docs as Code guide](01-docs-as-code/README.md) and [ADR index](04-adr/README.md) |
+| Reviewing or testing | [Traceability matrix](05-rtm/README.md) |
+| Running or deploying it | [arc42 §7 Deployment view](02-arc42/07-deployment-view.md) |
+
+## Other documentation
+
+These files were already in the repository. This docs set links to them and does not copy them.
+
+- [components/](components/): the project's own component notes (API routes, auth, components, database, hooks and state, middleware, pages, Telegram, thumbnails). Not changed by this docs set.
+- [../README.md](../README.md): project overview, setup steps, user manual, deployment, roadmap and security notes.
+- [../ARCHITECTURE.md](../ARCHITECTURE.md): short architecture map with a directory table and entry points.
+- [../CLAUDE.md](../CLAUDE.md): command and convention notes for tools.
+- [../unlimitade-storage/PLAN.md](../unlimitade-storage/PLAN.md): the original build plan, with the eight approaches and storage strategies that were compared. The ADRs cite it.
+- [../unlimitade-storage/AGENTS.md](../unlimitade-storage/AGENTS.md): warning that this Next.js version has breaking changes compared with older releases.
+- [../Obsidian Vault/](../Obsidian%20Vault/Home.md): a set of Obsidian notes that describe the same code. Out of scope for these docs.
+
+## Status
+
+| Generated | Commit | Scope |
+|-----------|--------|-------|
+| 2026-12-06 | `2248334` | Migrated to the five-pillar layout. Every fact re-checked against the code at this commit. |
+| 2026-12-05 | `2248334` | First backfill, in the older layout (arc42 in `architecture/`, Nygard-style ADRs in `adr/`, RTM in `requirements/`). |
