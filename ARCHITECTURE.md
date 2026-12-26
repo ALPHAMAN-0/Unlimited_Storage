@@ -3,7 +3,7 @@ tags: [architecture, Unlimited_Storage]
 ---
 
 ## 1. Stack
-- TypeScript, Next.js 16.2.1 (App Router), React 19.2.4 — unlimitade-storage/package.json
+- TypeScript, Next.js 16.5.3 (App Router), React 19.3.1 — unlimitade-storage/package.json
 - UI: Tailwind CSS 4, shadcn/ui, @base-ui/react, lucide-react, next-themes, sonner
 - Data: Prisma 7.5 + @libsql/client (SQLite/LibSQL); state: SWR + Zustand
 - Telegram integration: grammy (Bot API), telegram (MTProto, for files >50MB), exifr, sharp (thumbnails)
