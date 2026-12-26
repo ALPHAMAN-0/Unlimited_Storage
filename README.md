@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-16.2-black?logo=next.js" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Next.js-16.5-black?logo=next.js" alt="Next.js" />
   <img src="https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Telegram-Bot%20API-26A5E4?logo=telegram" alt="Telegram" />
   <img src="https://img.shields.io/badge/Prisma-7.5-2D3748?logo=prisma" alt="Prisma" />

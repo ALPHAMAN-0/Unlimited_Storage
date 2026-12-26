@@ -6,7 +6,7 @@ This section lists the constraints that limit the design. Each one comes from a 
 
 | Constraint | Background / evidence | Effect |
 |------------|-----------------------|--------|
-| Next.js 16.2.1 with the App Router, React 19.2.4, TypeScript 5. | `unlimitade-storage/package.json`. The App Router layout is in `unlimitade-storage/src/app/`. | Route handlers and pages follow the App Router conventions. |
+| Next.js 16.5.3 with the App Router, React 19.3.1, TypeScript 5. | `unlimitade-storage/package.json`. The App Router layout is in `unlimitade-storage/src/app/`. | Route handlers and pages follow the App Router conventions. |
 | Next.js has breaking changes compared with older releases. | `unlimitade-storage/AGENTS.md` | Read the Next.js docs that ship with the installed version before writing framework code. See [ADR-0002](../04-adr/0002-nextjs-app-router-monolith.md). |
 | Upload path split at 50 MB. Files up to 50 MB use the Telegram Bot API. Larger files use MTProto. | `unlimitade-storage/src/lib/telegram/upload.ts` (`FIFTY_MB`). | Larger files need the MTProto client, which needs an API ID, API hash and session string (`TELEGRAM_API_ID`, `TELEGRAM_API_HASH`, `TELEGRAM_SESSION`). See [ADR-0007](../04-adr/0007-split-upload-path-at-50-mb.md). |
 | Download uses the Bot API `getFile` call for all files. The code comment says that call supports files up to 20 MB. | `unlimitade-storage/src/lib/telegram/download.ts` (doc comment). | Downloads of larger files may fail. See [R3](11-risks-and-technical-debt.md). |
